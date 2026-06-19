@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Expense Tracker</h1>
+
+        <form id="expenseForm">
+            <input type="number" id="amount" placeholder="Amount" required>
+
+            <select id="category">
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Study</option>
+                <option>Other</option>
+            </select>
+
+            <input type="text" id="description" placeholder="Description" required>
+
+            <input type="date" id="date" required>
+
+            <button type="submit">Add Expense</button>
+        </form>
+
+        <input type="text" id="search" placeholder="Search Expense">
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expenseTable"></tbody>
+            </table>
+        </div>
+
+        <div class="stats">
+            <h3>Total Expense: ₹<span id="totalExpense">0</span></h3>
+            <h3>Total Entries: <span id="totalEntries">0</span></h3>
+            <h3>Highest Expense: ₹<span id="highestExpense">0</span></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
